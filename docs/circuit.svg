@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1198 290" width="1198" height="290" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1198" height="290" fill="#ffffff"/>
+<text x="599" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">Desk bot wiring</text>
+<rect x="484" y="70" width="230" height="164" rx="10" fill="#0f766e"/>
+<text x="599" y="60" text-anchor="middle" font-size="16" font-weight="700" fill="#0f766e">ESP32-S3 / C3</text>
+<rect x="24" y="70" width="270" height="146" rx="8" fill="#f8fafc" stroke="#2563eb" stroke-width="2"/>
+<text x="159" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">SH1106 OLED</text>
+<line x1="294" y1="114" x2="484" y2="114" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="114" r="3.5" fill="#2563eb"/><circle cx="484" cy="114" r="3.5" fill="#fbbf24"/>
+<text x="284" y="118" text-anchor="end" font-size="12.5" fill="#0f172a">VCC</text>
+<text x="494" y="118" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">3V3</text>
+<line x1="294" y1="140" x2="484" y2="140" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="140" r="3.5" fill="#2563eb"/><circle cx="484" cy="140" r="3.5" fill="#fbbf24"/>
+<text x="284" y="144" text-anchor="end" font-size="12.5" fill="#0f172a">GND</text>
+<text x="494" y="144" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">GND</text>
+<line x1="294" y1="166" x2="484" y2="166" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="166" r="3.5" fill="#2563eb"/><circle cx="484" cy="166" r="3.5" fill="#fbbf24"/>
+<text x="284" y="170" text-anchor="end" font-size="12.5" fill="#0f172a">SDA</text>
+<text x="494" y="170" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">GPIO8</text>
+<line x1="294" y1="192" x2="484" y2="192" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="192" r="3.5" fill="#2563eb"/><circle cx="484" cy="192" r="3.5" fill="#fbbf24"/>
+<text x="284" y="196" text-anchor="end" font-size="12.5" fill="#0f172a">SCL</text>
+<text x="494" y="196" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">GPIO9</text>
+<text x="599" y="270" text-anchor="middle" font-size="12.5" fill="#b91c1c">Powered over USB.</text>
+</svg>
